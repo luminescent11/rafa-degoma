@@ -21,14 +21,15 @@
         <a href="#ml">Machine Learning</a>
         <a href="#simulations">Simulations</a>
         <a href="#games">Games</a>
+        <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
 
     <main>
       <div id="hero">
-        <h1>I'm a student who makes machine learning applications.</h1>
-        <p>I also make physical simulations and games. Take a look at my projects below.</p>
+        <h1><span>Modeling physical systems and messy</span><span>real-world data with math, physics, and ML.</span></h1>
+        <p>Hi, I'm Rafa, a student-athlete-builder who makes ML models and applications in messy data, with fundamentals grounded in math and physics.</p>
       </div>
 
       <div id="featured">
@@ -77,12 +78,13 @@
         <h2 class="reveal">Machine Learning</h2>
 
         <div class="container">
-          <div class="box box-reveal">
-            <div class="box-banners">
-              <a href="https://nhsjs.com/2026/tuning-hyperparameters-to-improve-average-precision-in-object-detection-for-the-nasal-mucosa-cell-dataset/" class="box-banner" aria-label="Published, NHSJS">Published, NHSJS</a>
-            </div>
+          <a href="https://nhsjs.com/2026/tuning-hyperparameters-to-improve-average-precision-in-object-detection-for-the-nasal-mucosa-cell-dataset/" class="box box-reveal box-awarded">
             <div class="boxmedia">
               <img src="assets/nasalmucosa.png" class="boximage" alt="Nasal Cytology" />
+            </div>
+            <div class="box-award box-award-publication">
+              <span class="box-award-title">Published Research</span>
+              <span class="box-award-detail">NHSJS · 2026</span>
             </div>
             <div class="boxcaption">
               <span class="boxtitle">Nasal Cytology Stain Object Detection</span>
@@ -91,62 +93,107 @@
             <div class="box-overlay">
               <p>A research project that created a higher-performing object detection model on the NMCD dataset by augmenting data and adjusting the loss function. The inference demo is in progress.</p>
             </div>
-          </div>
+          </a>
 
-          <div class="box box-reveal">
-            <div class="box-banners">
-              <a href="https://highschoolhackathon.org/" class="box-banner box-banner-long" aria-label="High Honors Award out of 1000+ projects, Veritas International HS Hackathon">High Honors Award out of 1000+ projects, Veritas International HS Hackathon</a>
-            </div>
+          <div class="box box-reveal box-awarded box-has-links">
             <div class="boxmedia">
               <img src="assets/TB_cells.png" class="boximage" alt="TB bacteria cells" />
             </div>
+            <div class="box-award box-award-honors">
+              <span class="box-award-title">High Honors Award</span>
+              <span class="box-award-detail">Among 1,000+ projects · Veritas International HS Hackathon</span>
+            </div>
             <div class="boxcaption">
               <span class="boxtitle">Camera shift in TB bacteria detection</span>
-              <span class="boxdesc">Developed a YOLO26s model for detecting TB bacteria to assist under-resourced lab technicians in TB diagnosis. Conducted a camera shift experiment using a public dataset to determine whether changing hospital camera affects model performance.</span>
+              <div class="box-project-links">
+                <a href="https://github.com/luminescent11/MTB-Detection" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Camera shift in TB bacteria detection">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297a12 12 0 0 0-3.793 23.385c.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.333-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.014 0c2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.232 1.91 1.232 3.22 0 4.607-2.807 5.625-5.48 5.92.43.37.823 1.096.823 2.21 0 1.594-.014 2.88-.014 3.27 0 .32.216.694.825.576A12.002 12.002 0 0 0 12 .297Z"/></svg>
+                  GitHub
+                </a>
+                <a href="https://colab.research.google.com/drive/13qs_58PLbqPOlyP0rYlYcmF5G9sREZRG" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="Google Colab notebook for Camera shift in TB bacteria detection">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#F9AB00" d="M16.9414 4.9757a7.033 7.033 0 0 0-4.9308 2.0646 7.033 7.033 0 0 0-.1232 9.8068l2.395-2.395a3.6455 3.6455 0 0 1 5.1497-5.1478l2.397-2.3989a7.033 7.033 0 0 0-4.8877-1.9297zM7.07 4.9855a7.033 7.033 0 0 0-4.8878 1.9316l2.3911 2.3911a3.6434 3.6434 0 0 1 5.0227.1271l1.7341-2.9737-.0997-.0802A7.033 7.033 0 0 0 7.07 4.9855zm15.0093 2.1721l-2.3892 2.3911a3.6455 3.6455 0 0 1-5.1497 5.1497l-2.4067 2.4068a7.0362 7.0362 0 0 0 9.9456-9.9476zM1.932 7.1674a7.033 7.033 0 0 0-.002 9.6816l2.397-2.397a3.6434 3.6434 0 0 1-.004-4.8916zm7.664 7.4235c-1.38 1.3816-3.5863 1.411-5.0168.1134l-2.397 2.395c2.4693 2.3328 6.263 2.5753 9.0072.5455l.1368-.1115z"/></svg>
+                  Colab
+                </a>
+              </div>
+              <span class="boxdesc">Developed a YOLO26s model for detecting TB bacteria to assist under-resourced lab technicians in TB bacteria counting and thus diagnosis. Conducted a camera shift experiment using a public dataset to determine whether changing hospital camera affects model performance.</span>
             </div>
             <div class="box-overlay">
               <p>Developed a YOLO26s model for detecting TB bacteria to assist under-resourced lab technicians in TB diagnosis. Conducted a camera shift experiment using a public dataset to determine whether changing hospital camera affects model performance.</p>
             </div>
           </div>
 
-          <a href="https://emotion-classification-frontend.vercel.app/" class="box box-reveal">
+          <div class="box box-reveal box-has-links">
             <div class="boxmedia">
               <img src="assets/NA_emotion.png" class="boximage" alt="Emotions" />
             </div>
             <div class="boxcaption">
               <span class="boxtitle">Emotion Classification Model</span>
+              <div class="box-project-links">
+                <a href="https://github.com/luminescent11/emotion-classification-api" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub API repository for Emotion Classification">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297a12 12 0 0 0-3.793 23.385c.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.333-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.014 0c2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.232 1.91 1.232 3.22 0 4.607-2.807 5.625-5.48 5.92.43.37.823 1.096.823 2.21 0 1.594-.014 2.88-.014 3.27 0 .32.216.694.825.576A12.002 12.002 0 0 0 12 .297Z"/></svg>
+                  API
+                </a>
+                <a href="https://colab.research.google.com/drive/1vFuc-dgZgUlzi1ZlMuFjrZaZBYHACZNC" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="Google Colab model notebook for Emotion Classification">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#F9AB00" d="M16.9414 4.9757a7.033 7.033 0 0 0-4.9308 2.0646 7.033 7.033 0 0 0-.1232 9.8068l2.395-2.395a3.6455 3.6455 0 0 1 5.1497-5.1478l2.397-2.3989a7.033 7.033 0 0 0-4.8877-1.9297zM7.07 4.9855a7.033 7.033 0 0 0-4.8878 1.9316l2.3911 2.3911a3.6434 3.6434 0 0 1 5.0227.1271l1.7341-2.9737-.0997-.0802A7.033 7.033 0 0 0 7.07 4.9855zm15.0093 2.1721l-2.3892 2.3911a3.6455 3.6455 0 0 1-5.1497 5.1497l-2.4067 2.4068a7.0362 7.0362 0 0 0 9.9456-9.9476zM1.932 7.1674a7.033 7.033 0 0 0-.002 9.6816l2.397-2.397a3.6434 3.6434 0 0 1-.004-4.8916zm7.664 7.4235c-1.38 1.3816-3.5863 1.411-5.0168.1134l-2.397 2.395c2.4693 2.3328 6.263 2.5753 9.0072.5455l.1368-.1115z"/></svg>
+                  Model notebook
+                </a>
+                <span class="project-status" title="Audit the emotion classification code">Needs maintenance</span>
+              </div>
               <span class="boxdesc">This model uses Meta's HuBERT model to extract 768 meaningful features from raw audio data, then passes the features through a classifier head to classify the file as one of 7 emotions.</span>
             </div>
             <div class="box-overlay">
               <p>This model uses Meta's HuBERT model to extract 768 meaningful features from raw audio data, then passes the features through a classifier head to classify the file as one of 7 emotions.</p>
             </div>
-          </a>
+            <a href="https://emotion-classification-frontend.vercel.app/" class="box-main-link" aria-label="Open Emotion Classification Model demo"></a>
+          </div>
 
-          <a href="https://nn-from-scratch-frontend.vercel.app/" class="box box-reveal">
+          <div class="box box-reveal box-has-links">
             <div class="boxmedia">
               <img src="assets/neuralnet.png" class="boximage" alt="Neural network visualization" />
             </div>
             <div class="boxcaption">
               <span class="boxtitle">Neural Network From Scratch</span>
+              <div class="box-project-links">
+                <a href="https://github.com/luminescent11/Neural-network-from-scratch" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Neural Network From Scratch">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297a12 12 0 0 0-3.793 23.385c.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.333-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.014 0c2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.232 1.91 1.232 3.22 0 4.607-2.807 5.625-5.48 5.92.43.37.823 1.096.823 2.21 0 1.594-.014 2.88-.014 3.27 0 .32.216.694.825.576A12.002 12.002 0 0 0 12 .297Z"/></svg>
+                  GitHub
+                </a>
+                <a href="https://colab.research.google.com/drive/171S_M8sBizVeMpVMWFXcVLyQgxdN3hOh" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="Google Colab notebook for Neural Network From Scratch">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#F9AB00" d="M16.9414 4.9757a7.033 7.033 0 0 0-4.9308 2.0646 7.033 7.033 0 0 0-.1232 9.8068l2.395-2.395a3.6455 3.6455 0 0 1 5.1497-5.1478l2.397-2.3989a7.033 7.033 0 0 0-4.8877-1.9297zM7.07 4.9855a7.033 7.033 0 0 0-4.8878 1.9316l2.3911 2.3911a3.6434 3.6434 0 0 1 5.0227.1271l1.7341-2.9737-.0997-.0802A7.033 7.033 0 0 0 7.07 4.9855zm15.0093 2.1721l-2.3892 2.3911a3.6455 3.6455 0 0 1-5.1497 5.1497l-2.4067 2.4068a7.0362 7.0362 0 0 0 9.9456-9.9476zM1.932 7.1674a7.033 7.033 0 0 0-.002 9.6816l2.397-2.397a3.6434 3.6434 0 0 1-.004-4.8916zm7.664 7.4235c-1.38 1.3816-3.5863 1.411-5.0168.1134l-2.397 2.395c2.4693 2.3328 6.263 2.5753 9.0072.5455l.1368-.1115z"/></svg>
+                  Colab
+                </a>
+                <span class="project-status" title="Audit the code and website">Needs maintenance</span>
+              </div>
               <span class="boxdesc">Two classes implementing a standard, fully-connected neural network without deep learning libraries (PyTorch, TensorFlow), using only SymPy and NumPy. Backpropagation used a symbolic differentiation approach, constructing a SymPy expression for each derivative, then plugging in snapshotted values taken during forward passes to calculate gradients.</span>
             </div>
             <div class="box-overlay">
               <p>Two classes implementing a standard, fully-connected neural network without deep learning libraries (PyTorch, TensorFlow), using only SymPy and NumPy. Backpropagation used a symbolic differentiation approach, constructing a SymPy expression for each derivative, then plugging in snapshotted values taken during forward passes to calculate gradients.</p>
             </div>
-          </a>
+            <a href="https://nn-from-scratch-frontend.vercel.app/" class="box-main-link" aria-label="Open Neural Network From Scratch demo"></a>
+          </div>
 
-          <a href="https://github.com/luminescent11/Damped-Harmonic-Oscillator" class="box box-reveal">
+          <div class="box box-reveal box-has-links">
             <div class="boxmedia">
               <img src="assets/DHO_graph.png" class="boximage" alt="DHO graph" />
             </div>
             <div class="boxcaption">
               <span class="boxtitle">Damped Harmonic Oscillation Predictor</span>
+              <div class="box-project-links">
+                <a href="https://github.com/luminescent11/Damped-Harmonic-Oscillator" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Damped Harmonic Oscillation Predictor">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297a12 12 0 0 0-3.793 23.385c.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.333-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.014 0c2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.232 1.91 1.232 3.22 0 4.607-2.807 5.625-5.48 5.92.43.37.823 1.096.823 2.21 0 1.594-.014 2.88-.014 3.27 0 .32.216.694.825.576A12.002 12.002 0 0 0 12 .297Z"/></svg>
+                  GitHub
+                </a>
+                <a href="https://colab.research.google.com/drive/1DeG0yY4xt3iLZCa9perpCFk0wXGpYy9U" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="Google Colab notebook for Damped Harmonic Oscillation Predictor">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#F9AB00" d="M16.9414 4.9757a7.033 7.033 0 0 0-4.9308 2.0646 7.033 7.033 0 0 0-.1232 9.8068l2.395-2.395a3.6455 3.6455 0 0 1 5.1497-5.1478l2.397-2.3989a7.033 7.033 0 0 0-4.8877-1.9297zM7.07 4.9855a7.033 7.033 0 0 0-4.8878 1.9316l2.3911 2.3911a3.6434 3.6434 0 0 1 5.0227.1271l1.7341-2.9737-.0997-.0802A7.033 7.033 0 0 0 7.07 4.9855zm15.0093 2.1721l-2.3892 2.3911a3.6455 3.6455 0 0 1-5.1497 5.1497l-2.4067 2.4068a7.0362 7.0362 0 0 0 9.9456-9.9476zM1.932 7.1674a7.033 7.033 0 0 0-.002 9.6816l2.397-2.397a3.6434 3.6434 0 0 1-.004-4.8916zm7.664 7.4235c-1.38 1.3816-3.5863 1.411-5.0168.1134l-2.397 2.395c2.4693 2.3328 6.263 2.5753 9.0072.5455l.1368-.1115z"/></svg>
+                  Colab
+                </a>
+              </div>
               <span class="boxdesc">A physics-informed neural network (PINN) predicting the motion of a damped harmonic oscillator: fourier features are extracted to avoid spectral bias, and an exponential envelope multiplied predictions to help the model understand the damping better.</span>
             </div>
             <div class="box-overlay">
               <p>A physics-informed neural network (PINN) predicting the motion of a damped harmonic oscillator: fourier features are extracted to avoid spectral bias, and an exponential envelope multiplied predictions to help the model understand the damping better.</p>
             </div>
-          </a>
+          </div>
 
         </div>
       </div>
@@ -169,18 +216,28 @@
             </div>
           </a>
 
-          <a href="https://github.com/luminescent11/Double-Pendulum-Simulation/tree/main" class="box box-reveal">
+          <div class="box box-reveal box-has-links">
             <div class="boxmedia">
               <img src="assets/double_pendulum.png" class="boximage" alt="Double pendulum simulation" />
             </div>
             <div class="boxcaption">
               <span class="boxtitle">Double Pendulum Simulation</span>
+              <div class="box-project-links">
+                <a href="https://github.com/luminescent11/Double-Pendulum-Simulation/tree/main" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Double Pendulum Simulation">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297a12 12 0 0 0-3.793 23.385c.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.333-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.014 0c2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.232 1.91 1.232 3.22 0 4.607-2.807 5.625-5.48 5.92.43.37.823 1.096.823 2.21 0 1.594-.014 2.88-.014 3.27 0 .32.216.694.825.576A12.002 12.002 0 0 0 12 .297Z"/></svg>
+                  GitHub
+                </a>
+                <a href="https://colab.research.google.com/drive/10MnvfeuhLvTTHmludy3WxlcYL8mHyiBq" class="box-project-link" target="_blank" rel="noopener noreferrer" aria-label="Google Colab notebook for Double Pendulum Simulation">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#F9AB00" d="M16.9414 4.9757a7.033 7.033 0 0 0-4.9308 2.0646 7.033 7.033 0 0 0-.1232 9.8068l2.395-2.395a3.6455 3.6455 0 0 1 5.1497-5.1478l2.397-2.3989a7.033 7.033 0 0 0-4.8877-1.9297zM7.07 4.9855a7.033 7.033 0 0 0-4.8878 1.9316l2.3911 2.3911a3.6434 3.6434 0 0 1 5.0227.1271l1.7341-2.9737-.0997-.0802A7.033 7.033 0 0 0 7.07 4.9855zm15.0093 2.1721l-2.3892 2.3911a3.6455 3.6455 0 0 1-5.1497 5.1497l-2.4067 2.4068a7.0362 7.0362 0 0 0 9.9456-9.9476zM1.932 7.1674a7.033 7.033 0 0 0-.002 9.6816l2.397-2.397a3.6434 3.6434 0 0 1-.004-4.8916zm7.664 7.4235c-1.38 1.3816-3.5863 1.411-5.0168.1134l-2.397 2.395c2.4693 2.3328 6.263 2.5753 9.0072.5455l.1368-.1115z"/></svg>
+                  Colab
+                </a>
+              </div>
               <span class="boxdesc">Uses analytically derived law to simulate double pendulum motion, demonstrating chaos of the system. Visualizes using matplotlib inline.</span>
             </div>
             <div class="box-overlay">
               <p>Uses analytically derived law to simulate double pendulum motion, demonstrating chaos of the system. Visualizes using matplotlib inline.</p>
             </div>
-          </a>
+          </div>
         </div>
       </div>
 
@@ -226,6 +283,15 @@
               <p>A bullet hell game made with the Godot game engine. I eventually scrapped most of my ideas for this to work on other projects.</p>
             </div>
           </a>
+        </div>
+      </div>
+
+      <div id="resume">
+        <h2 class="reveal">Resume</h2>
+        <div class="resume-placeholder reveal">
+          <object class="resume-pdf" data="assets/resume-coming-soon.pdf" type="application/pdf" aria-label="Resume coming soon placeholder">
+            <p>Resume coming soon! <a href="assets/resume-coming-soon.pdf">Open placeholder PDF</a></p>
+          </object>
         </div>
       </div>
 
